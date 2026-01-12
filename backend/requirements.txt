@@ -1,0 +1,28 @@
+# Rhode Island Statehouse AI Demo - Backend Dependencies
+# Compatible with Python 3.10 - 3.13 (3.14 has limited package support)
+
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# LangChain ecosystem (using latest compatible versions)
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain-chroma>=0.1.0
+
+# Vector store - using Chroma without onnxruntime embedding
+chromadb>=0.5.0
+
+# Document processing
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# Environment and utilities
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+
+# HTTP client
+httpx>=0.27.0
