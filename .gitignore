@@ -1,0 +1,69 @@
+# Rhode Island Statehouse AI Demo - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+.ENV
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.next/
+out/
+dist/
+build/
+
+# ChromaDB / Vector Store
+backend/data/chroma_db/
+*.sqlite3
+*.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+backend/data/documents/*.pdf
+backend/data/documents/*.txt
+!backend/data/documents/.gitkeep
+
+# Keep sample documents structure but ignore actual content
+# (Users should add their own documents)
