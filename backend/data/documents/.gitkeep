@@ -1,0 +1,9 @@
+# This directory contains Rhode Island legislative documents for the RAG demo
+# Supported formats: PDF, TXT
+# 
+# Sample documents included:
+# - ri_climate_resilience_act_2024.txt
+# - ri_affordable_housing_act_2023.txt
+# - ri_fy2025_budget_summary.txt
+#
+# Add your own PDFs here and restart the backend to index them.
